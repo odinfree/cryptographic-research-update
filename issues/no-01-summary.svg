@@ -1,0 +1,374 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="3512" viewBox="0 0 1600 3512">
+<rect x="0.0" y="0.0" width="1600.0" height="3512.0" fill="#ffffff" rx="0"/>
+<text x="60.0" y="54.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" fill="#191919" text-anchor="start" font-weight="700">Nine contest boards on 30 December 2026: the leading public results, in each board's own unit</text>
+<text x="60.0" y="82.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#666666" text-anchor="start">Each group says what its board measures, which direction is better, what its status word means, and why the result is of interest. Nothing here is a break of a deployed primitive. Bits mean something</text>
+<text x="60.0" y="100.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#666666" text-anchor="start">different on every board, so values do not compare across groups, and a row says where it does not compare within its group.</text>
+<text x="60.0" y="138.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">ecdlp.live (Cryptography Consulting): discrete logarithms actually computed on small curves</text>
+<text x="60.0" y="160.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The largest curves solved here are 56 and 64 effective bits. By the site's estimate of classical work, the deployed curves on these ladders are 2^36 to 2^72 times further, and ecdlp.live lists every</text>
+<text x="60.0" y="179.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">production curve as unbroken.</text>
+<text x="60.0" y="200.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Value: the largest curve solved on each ladder, in effective security bits per the site's API (log2 of the best-known classical work). Higher = larger curve solved. Status: verified proof means the site checked the</text>
+<text x="60.0" y="217.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">submitted discrete logarithm.</text>
+<text x="60.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Ladder and curve solved</text>
+<text x="340.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Effective bits</text>
+<text x="540.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Distance to the deployed curves on the same ladder</text>
+<text x="1180.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="247.0" x2="1540.0" y2="247.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Prime-order curves: secp112r1</text>
+<text x="340.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">56 effective bits</text>
+<text x="540.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">secp256k1 and P-256 (deployed): 128 effective bits, 72 bits above, a factor 2^72 more work</text>
+<text x="1180.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">MAXSIM, 7 Dec</text>
+<text x="1370.0" y="268.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">verified proof</text>
+<line x1="60.0" y1="276.0" x2="1540.0" y2="276.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Pairing curves: BN-128</text>
+<text x="340.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">64 effective bits</text>
+<text x="540.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">BN254 (deployed): 100 effective bits, 36 bits above, a factor 2^36 more work. BLS12-381</text>
+<text x="540.0" y="313.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">(deployed): 124 effective bits</text>
+<text x="1180.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">hellkama_eu, 22 Dec</text>
+<text x="1370.0" y="296.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">verified proof</text>
+<line x1="60.0" y1="321.0" x2="1540.0" y2="321.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="351.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">CurveSmash (Yukon, Eigen Labs): the modelled cost of attacking a curve</text>
+<text x="60.0" y="373.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The lowest cost estimate on every track is odinfree's, by less than 0.001 bits on secp256k1 and P-256 and by 0.3 to 1.5 bits on the other three tracks. No entry shown has been human-reviewed (no human</text>
+<text x="60.0" y="392.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">decision on this board since 30 Oct). The BN254 estimate is far below the track's start but disputed. These are cost estimates under one model, not attacks carried out: they show how far the cheapest</text>
+<text x="60.0" y="411.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">modelled attack strategies stand from each curve's rating.</text>
+<text x="60.0" y="432.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Value: log2 of the modelled cost of the best attack, in bits, under the track's cost model. Lower = cheaper modelled attack. Each track counts work in its own unit (one reference operation of its curve), so values of</text>
+<text x="60.0" y="449.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">different curves are not on one scale. The nominal 128 bits on the first two rows is the usual rating of those curves, shown as context. Memory is not scored. Status: judge-valid, pending human review means an AI judge</text>
+<text x="60.0" y="466.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">marked the entry valid and no human has decided (2,488 entries wait).</text>
+<text x="60.0" y="489.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Curve and task</text>
+<text x="340.0" y="489.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Modelled attack cost</text>
+<text x="540.0" y="489.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Reference, runner-up and caveats</text>
+<text x="1180.0" y="489.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="489.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="496.0" x2="1540.0" y2="496.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="517.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">secp256k1: discrete logarithm</text>
+<text x="340.0" y="517.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">122.5 bits</text>
+<text x="540.0" y="517.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Nominal security of the curve: 128 bits, so 5.5 bits (a factor of about 45 in work) below it.</text>
+<text x="540.0" y="534.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Runner-up: carni-ships, 0.0000015 bits higher (the same value to five decimals)</text>
+<text x="1180.0" y="517.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 30 Dec</text>
+<text x="1370.0" y="517.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="534.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="542.0" x2="1540.0" y2="542.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="562.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">P-256: discrete logarithm</text>
+<text x="340.0" y="562.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">124.2 bits</text>
+<text x="540.0" y="562.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Nominal 128 bits, so 3.8 bits (a factor of about 14 in work) below it. Runner-up:</text>
+<text x="540.0" y="579.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">carni-ships, 0.0009 bits higher</text>
+<text x="1180.0" y="562.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 30 Dec</text>
+<text x="1370.0" y="562.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="579.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="587.0" x2="1540.0" y2="587.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="607.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">BLS12-381 G1: discrete logarithm (plain</text>
+<text x="60.0" y="624.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">and powers-of-tau tracks, same best</text>
+<text x="60.0" y="641.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">value)</text>
+<text x="340.0" y="607.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">86.8 bits</text>
+<text x="540.0" y="607.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">No reference figure available for this task. Runner-up: carni-ships, 1.5 bits higher</text>
+<text x="1180.0" y="607.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 28 Dec</text>
+<text x="1370.0" y="607.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="624.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="649.0" x2="1540.0" y2="649.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="669.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">BLS12-381: pairing inversion (both</text>
+<text x="60.0" y="686.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">directions, same best value)</text>
+<text x="340.0" y="669.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">83.5 bits</text>
+<text x="540.0" y="669.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">No reference figure available in this unit. Under their own models, which do not compare bit</text>
+<text x="540.0" y="686.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">for bit with the track's unit, ecdlp.live rates the curve at 124 effective bits and Botrel's</text>
+<text x="540.0" y="703.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">paper (ePrint 2026/2831) costs a full attack at about 2^120.4 instructions, adding that the</text>
+<text x="540.0" y="720.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">curve faces no practical break today. Runner-up: aburan28, 0.3 bits higher</text>
+<text x="1180.0" y="669.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 28 Dec</text>
+<text x="1370.0" y="669.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="686.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="728.0" x2="1540.0" y2="728.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="748.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">BN254: discrete logarithm in the</text>
+<text x="60.0" y="765.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">pairing target group, and pairing</text>
+<text x="60.0" y="782.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">inversion (two tracks, same best value)</text>
+<text x="340.0" y="748.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">70.4 bits, disputed</text>
+<text x="540.0" y="748.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Track start, 11 Nov: 99.0 bits (gbotrel), so 28.6 bits below it. Runner-up: raullenchai, 0.7</text>
+<text x="540.0" y="765.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">bits higher. Disputed: Nick Sullivan objected on 12 Dec that every BN254 score below 76 bits</text>
+<text x="540.0" y="782.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">rests on a survival constant set by hand instead of computed, and that those scores therefore</text>
+<text x="540.0" y="799.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">hide a bug. No reply from the setter or the judges. Outside estimates of the cost of breaking</text>
+<text x="540.0" y="816.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">BN254, each under its own model, not the track's: Botrel 2^95.4 instructions, Feist 93 to 94</text>
+<text x="540.0" y="833.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">bits, Chai and Fan 67.8 bits. ecdlp.live rates the curve at 100 effective bits, unbroken</text>
+<text x="1180.0" y="748.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 27 Dec</text>
+<text x="1370.0" y="748.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="765.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="841.0" x2="1540.0" y2="841.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="871.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">HashSmash (Yukon, Eigen Labs): collision attacks on hash functions with fewer rounds</text>
+<text x="60.0" y="893.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Collision costs sit below the board's safe line only for SHA-256 cut to 42 of its 64 rounds and Poseidon cut to 21 of its 56 partial rounds. At full rounds both stay above the line (the SHA3-256 side</text>
+<text x="60.0" y="912.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">track fixes its rounds at 5 and is not measured against the line). No full hash function is broken here.</text>
+<text x="60.0" y="933.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Value: log2 of time × memory for the lowest reported cost of a collision attack at that round count, in bits, as judged. Lower = cheaper attack. The board's own bands: wounded below 120 bits, safe at 120 bits or more.</text>
+<text x="60.0" y="950.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">A result below the line at more rounds is closer to the full function. Status: judge-valid, pending human review (an AI judge marked the entry valid, no human has decided).</text>
+<text x="60.0" y="973.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Hash and rounds attacked</text>
+<text x="340.0" y="973.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Collision cost</text>
+<text x="540.0" y="973.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Against the board's safe line of 120 bits</text>
+<text x="1180.0" y="973.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="973.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="980.0" x2="1540.0" y2="980.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="1001.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">SHA-256, 42 of 64 rounds (the most</text>
+<text x="60.0" y="1018.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">rounds with a result below the line)</text>
+<text x="340.0" y="1001.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">119.5 bits</text>
+<text x="540.0" y="1001.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">0.5 bits below the line. Runner-up at round 42: Jbenisek, 0.02 bits higher. Round 43 and all</text>
+<text x="540.0" y="1018.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">64 rounds: 127.5 and 127.7 bits, above the line (carni-ships)</text>
+<text x="1180.0" y="1001.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">newjordan, 30 Dec</text>
+<text x="1370.0" y="1001.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="1018.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="1026.0" x2="1540.0" y2="1026.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1046.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Poseidon (the Zcash Orchard instance),</text>
+<text x="60.0" y="1063.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">21 of 56 partial rounds</text>
+<text x="340.0" y="1046.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">118.8 bits</text>
+<text x="540.0" y="1046.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">1.2 bits below the line. Round 22: 123.4 bits (newjordan) and all 56 partial rounds: 126.2</text>
+<text x="540.0" y="1063.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">bits (newjordan), both above the line. Runner-up at round 21: odinfree, 0.06 bits higher</text>
+<text x="1180.0" y="1046.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">newjordan, 30 Dec</text>
+<text x="1370.0" y="1046.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="1063.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="1071.0" x2="1540.0" y2="1071.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1091.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">SHA3-256, 5 of 24 rounds (a side track</text>
+<text x="60.0" y="1108.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">with the round count fixed at 5)</text>
+<text x="340.0" y="1091.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">14.9 bits</text>
+<text x="540.0" y="1091.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">A fixed-round side track: the safe line does not apply to it. Runner-up and previous best:</text>
+<text x="540.0" y="1108.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 0.09 bits higher (29 Dec)</text>
+<text x="1180.0" y="1091.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">newjordan, 29 Dec</text>
+<text x="1370.0" y="1091.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">judge-valid, pending</text>
+<text x="1370.0" y="1108.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">human review</text>
+<line x1="60.0" y1="1116.0" x2="1540.0" y2="1116.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1146.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">ECDSA.fail (Yukon, Eigen Labs): the quantum circuit for one secp256k1 point addition</text>
+<text x="60.0" y="1168.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">The best circuit is 70.8% below Google's circuit by the board's measure, and the challenge's start was 12.3 times it. Point addition is the step Shor's algorithm repeats to break a curve, so a smaller</text>
+<text x="60.0" y="1187.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">circuit lowers the estimated cost of a quantum attack on secp256k1, the curve behind Bitcoin signatures.</text>
+<text x="60.0" y="1208.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Value: Toffoli count × peak logical qubits (T × Q) for one point addition. Toffoli gates are the costly basic operations of a quantum circuit, logical qubits its working memory. Lower = smaller circuit. One point</text>
+<text x="60.0" y="1225.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">addition is not an estimate of a full attack. Status: promoted means the board ranked the circuit best on the scored product. Record is the board's word for the two ends of its trade-off curve, which are not ranked on</text>
+<text x="60.0" y="1242.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">the product.</text>
+<text x="60.0" y="1265.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Track</text>
+<text x="340.0" y="1265.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Best circuit</text>
+<text x="540.0" y="1265.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Against the references, and the next entrant</text>
+<text x="1180.0" y="1265.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="1265.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="1272.0" x2="1540.0" y2="1272.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="1293.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Best product, the scored track</text>
+<text x="340.0" y="1293.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">872.44 million T × Q</text>
+<text x="340.0" y="1310.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">(715,703 T × 1,219 Q)</text>
+<text x="540.0" y="1293.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Google's circuit: 2.1 million T × 1,425 Q = 2,992.5 million, so 70.8% below it. Challenge</text>
+<text x="540.0" y="1310.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">start: 10,758.9 million, 12.3 times this result. Next entrant: odinfree, 873.71 million,</text>
+<text x="540.0" y="1327.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">0.146% above. It built on an earlier bket7 submission. bket7's entry of 28 Dec builds on it</text>
+<text x="540.0" y="1344.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">in turn, and the result of 29 Dec on that entry</text>
+<text x="1180.0" y="1293.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">bket7, 29 Dec</text>
+<text x="1370.0" y="1293.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">promoted</text>
+<line x1="60.0" y1="1352.0" x2="1540.0" y2="1352.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Fewest qubits (one end of the trade-off</text>
+<text x="60.0" y="1389.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">curve)</text>
+<text x="340.0" y="1372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">619 Q at 1,694,380,038 T</text>
+<text x="540.0" y="1372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">A trade-off point, not the scored product: 1,048,821 million T × Q, about 1,200 times the</text>
+<text x="540.0" y="1389.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">best product</text>
+<text x="1180.0" y="1372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 28 Dec</text>
+<text x="1370.0" y="1372.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="1397.0" x2="1540.0" y2="1397.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1417.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Fewest Toffoli gates (the other end)</text>
+<text x="340.0" y="1417.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">684,506 T at 1,606 Q</text>
+<text x="540.0" y="1417.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">A trade-off point: 1,099.3 million T × Q, 1.26 times the best product</text>
+<text x="1180.0" y="1417.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">bket7, 26 Dec</text>
+<text x="1370.0" y="1417.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="1425.0" x2="1540.0" y2="1425.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1455.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">quantum.provably.fast (Starknet Foundation): quantum circuits for curve arithmetic and hashes</text>
+<text x="60.0" y="1477.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">All seven records are odinfree's: 16 to 36 times fewer Toffoli gates than the starting circuits on the five curve circuits, and 53 and 31,000 times less Toffoli depth on the two hashes, on more qubits.</text>
+<text x="60.0" y="1496.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">On six circuits most of that was cut by earlier record holders (realadii, samrendras, omarespejel), and the factors from odinfree's own record steps are 1.6 to 3.8, and 22.6 on BN254 point addition. The</text>
+<text x="60.0" y="1515.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">best standing circuit by anyone else is 4% to 47% above the record. A record here passed sampled input checks, not a formal verification.</text>
+<text x="60.0" y="1536.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Five pieces of curve arithmetic that Shor's algorithm, the quantum attack on curves, is built from, and two hash functions as Grover search, the quantum attack on hashes, would run them. Value: Toffoli gates for the</text>
+<text x="60.0" y="1553.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">curve circuits, Toffoli depth (the number of layers of Toffoli gates that must run one after another) for the hashes. Lower = cheaper quantum attack estimate. Cut by: the product of the improvements each entrant's own</text>
+<text x="60.0" y="1570.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">records made over the record standing before each, so a row's factors multiply to its total (up to rounding). Another entrant must beat the holder's best by 1%. The holder's own improvements count at any size. Status:</text>
+<text x="60.0" y="1587.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record means the circuit passed sampled input checks, not that it is formally verified. Not shown: the site's two other rankings per circuit (fewest qubits, qubits × depth).</text>
+<text x="60.0" y="1610.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Circuit (the board's title)</text>
+<text x="340.0" y="1610.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Record</text>
+<text x="540.0" y="1610.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Starting circuit, who cut how much, best standing circuit by another entrant</text>
+<text x="1180.0" y="1610.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="1610.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="1617.0" x2="1540.0" y2="1617.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="1638.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Modular multiplication, BN254 base</text>
+<text x="60.0" y="1655.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">field</text>
+<text x="340.0" y="1638.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">71,853 Toffoli gates</text>
+<text x="540.0" y="1638.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: 1,163,313 gates, 16.2× this record. Cut by realadii 8.94×, odinfree 1.64×, samrendras</text>
+<text x="540.0" y="1655.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">1.10×</text>
+<text x="540.0" y="1672.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: binharold, 19 Nov, 75,570 gates, 5% above the</text>
+<text x="540.0" y="1689.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<text x="1180.0" y="1638.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 25 Dec</text>
+<text x="1370.0" y="1638.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="1697.0" x2="1540.0" y2="1697.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1717.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Modular multiplication, BLS12-381 base</text>
+<text x="60.0" y="1734.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">field</text>
+<text x="340.0" y="1717.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">138,887 Toffoli gates</text>
+<text x="540.0" y="1717.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: 2,615,939 gates, 18.8× this record. Cut by realadii 8.85×, odinfree 1.86×, samrendras</text>
+<text x="540.0" y="1734.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">1.15×</text>
+<text x="540.0" y="1751.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: samrendras, 18 Nov, 168,114 gates, 21% above the</text>
+<text x="540.0" y="1768.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<text x="1180.0" y="1717.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 25 Dec</text>
+<text x="1370.0" y="1717.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="1776.0" x2="1540.0" y2="1776.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1796.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Modular inversion, BN254 base field</text>
+<text x="340.0" y="1796.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">410,964 Toffoli gates</text>
+<text x="540.0" y="1796.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: 13,806,458 gates, 33.6× this record. Cut by realadii 8.87×, odinfree 3.28×, samrendras</text>
+<text x="540.0" y="1813.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">1.08×, binharold 1.05×, tanctl 1.01×</text>
+<text x="540.0" y="1830.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: binharold, 23 Nov, 483,660 gates, 18% above the</text>
+<text x="540.0" y="1847.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<text x="1180.0" y="1796.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 27 Dec</text>
+<text x="1370.0" y="1796.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="1855.0" x2="1540.0" y2="1855.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1875.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Modular inversion, BLS12-381 base field</text>
+<text x="340.0" y="1875.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">872,388 Toffoli gates</text>
+<text x="540.0" y="1875.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: 30,973,810 gates, 35.5× this record. Cut by samrendras 7.74×, odinfree 3.76×, realadii</text>
+<text x="540.0" y="1892.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">1.16×, tanctl 1.03×, binharold 1.02×</text>
+<text x="540.0" y="1909.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: binharold, 23 Nov, 1,059,162 gates, 21% above the</text>
+<text x="540.0" y="1926.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<text x="1180.0" y="1875.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 27 Dec</text>
+<text x="1370.0" y="1875.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="1934.0" x2="1540.0" y2="1934.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="1954.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Point addition, BN254 G1</text>
+<text x="340.0" y="1954.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">1,341,503 Toffoli gates</text>
+<text x="540.0" y="1954.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: 36,942,343 gates, 27.5× this record. Cut by odinfree 22.6×, samrendras 1.10×,</text>
+<text x="540.0" y="1971.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">binharold 1.09×, tanctl 1.01×</text>
+<text x="540.0" y="1988.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: binharold, 17 Nov, 1,586,266 gates, 18% above the</text>
+<text x="540.0" y="2005.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<text x="540.0" y="2022.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Another curve and another measure than the ECDSA.fail rows above, so the two do not compare</text>
+<text x="1180.0" y="1954.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 27 Dec</text>
+<text x="1370.0" y="1954.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2030.0" x2="1540.0" y2="2030.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2050.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">BLAKE2s-256 of one 64-byte block</text>
+<text x="340.0" y="2050.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Toffoli depth 283</text>
+<text x="540.0" y="2050.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: depth 14,880, 52.6× this record. Cut by realadii 9.74×, omarespejel 2.00×, odinfree</text>
+<text x="540.0" y="2067.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">2.00×, samrendras 1.35×</text>
+<text x="540.0" y="2084.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: binharold, 18 Nov, depth 294, 4% above the record</text>
+<text x="540.0" y="2101.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">This record trades size for depth: 148,807 gates against 59,520 at the start, on 8,192 qubits</text>
+<text x="540.0" y="2118.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">against 1,284</text>
+<text x="1180.0" y="2050.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 25 Dec</text>
+<text x="1370.0" y="2050.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2126.0" x2="1540.0" y2="2126.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2146.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Poseidon2 permutation over M31, width</text>
+<text x="60.0" y="2163.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">16</text>
+<text x="340.0" y="2146.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Toffoli depth 696</text>
+<text x="540.0" y="2146.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Start: depth 21,622,572, 31,067× this record. Cut by realadii 6,146×, odinfree 2.51×,</text>
+<text x="540.0" y="2163.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">samrendras 1.99×, tanctl 1.01×</text>
+<text x="540.0" y="2180.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Best standing circuit by another entrant: tanctl, 19 Nov, depth 1,025, 47% above the record</text>
+<text x="540.0" y="2197.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Gates: 1,174,933 against 27,176,944 at the start (23.1× fewer), on 32,768 qubits against</text>
+<text x="540.0" y="2214.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">16,900</text>
+<text x="1180.0" y="2146.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 25 Dec</text>
+<text x="1370.0" y="2146.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2222.0" x2="1540.0" y2="2222.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2252.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">postquantum.provably.fast (Starknet Foundation and StarkWare): the gas cost of verifying a post-quantum signature on Starknet</text>
+<text x="60.0" y="2274.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Falcon-512, Falcon-1024 and ML-DSA-87 verify within Starknet's 100 million gas limit for one transaction. ML-DSA-44 is over the limit as scored, and inside it only by an older account measurement that</text>
+<text x="60.0" y="2293.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">precomputes at creation. SLH-DSA-128s is at 4 times the limit. All five records are odinfree's, 0.002% to 0.14% below the last record by another entrant. On four schemes most of the gas was saved by</text>
+<text x="60.0" y="2312.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">nadai2010 and rukafe0x, on SLH-DSA-128s by odinfree (63%) and nadai2010 (37%). The site states that its records are not audited.</text>
+<text x="60.0" y="2333.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Value: the scored mean gas of one signature verification over held-out signatures, in millions of gas (ML-DSA-87 is scored as a whole account transaction). Starknet allows 100 million gas to validate a transaction.</text>
+<text x="60.0" y="2350.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Lower = cheaper. The front page also shows a per-transaction figure inside an account, measured differently, given beside the score. Gas saved by: each entrant's share of the cut from the baseline to the record, summed</text>
+<text x="60.0" y="2367.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">over that entrant's own records (entrants under 1% left out, the holder always shown). A record must be at least 3,000 gas below the standing record. Status: record. The site states that its records are not audited.</text>
+<text x="60.0" y="2390.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Scheme</text>
+<text x="340.0" y="2390.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Scored gas</text>
+<text x="540.0" y="2390.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Against the limit, baseline, who saved how much, other entrants</text>
+<text x="1180.0" y="2390.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="2390.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="2397.0" x2="1540.0" y2="2397.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="2418.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Falcon-512</text>
+<text x="340.0" y="2418.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">24.0 million gas</text>
+<text x="540.0" y="2418.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Fits: per transaction on the front page 25.9 million, 74.1 million under the limit</text>
+<text x="540.0" y="2435.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Baseline: 48.4 million, 2.0× this record. Gas saved by nadai2010 81%, rukafe0x 17%, odinfree</text>
+<text x="540.0" y="2452.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">0.4%</text>
+<text x="540.0" y="2469.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Last record by another entrant: solanaqubits, 30 Nov, 34,678 gas (0.14%) more than this</text>
+<text x="540.0" y="2486.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<text x="540.0" y="2503.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">On 20 Dec the board pulled ten records of 23 Nov to 7 Dec (nine by rukafe0x, one by</text>
+<text x="540.0" y="2520.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">solanaqubits, not the one above) for accepting an invalid signature, on catches filed by</text>
+<text x="540.0" y="2537.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, whose corrected result at 24,037,312 gas took the record that day. This record</text>
+<text x="540.0" y="2554.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">replaced it on 21 Dec. binharold's listed result of 12 Dec, 24,034,112 gas, set no record:</text>
+<text x="540.0" y="2571.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">its account is larger than the board's size limit allows</text>
+<text x="1180.0" y="2418.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 21 Dec</text>
+<text x="1370.0" y="2418.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2579.0" x2="1540.0" y2="2579.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2599.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Falcon-1024</text>
+<text x="340.0" y="2599.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">48.3 million gas</text>
+<text x="540.0" y="2599.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Fits: per transaction on the front page 51.7 million, 48.3 million under the limit (the score</text>
+<text x="540.0" y="2616.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">plus 3.3 million the account spends to read its key)</text>
+<text x="540.0" y="2633.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Baseline: 143.3 million, 3.0× this record. Gas saved by nadai2010 93%, rukafe0x 6%, odinfree</text>
+<text x="540.0" y="2650.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">0.6%</text>
+<text x="540.0" y="2667.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Last record by another entrant: rukafe0x, 10 Dec, 7,100 gas (0.015%) more than this record</text>
+<text x="1180.0" y="2599.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 20 Dec</text>
+<text x="1370.0" y="2599.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2675.0" x2="1540.0" y2="2675.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2695.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">ML-DSA-87, scored as a whole account</text>
+<text x="60.0" y="2712.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">transaction</text>
+<text x="340.0" y="2695.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">85.6 million gas</text>
+<text x="540.0" y="2695.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Fits: 14.4 million under the limit (per transaction the same figure)</text>
+<text x="540.0" y="2712.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Baseline: 401.3 million, 4.7× this record. Gas saved by rukafe0x 60%, nadai2010 40%, odinfree</text>
+<text x="540.0" y="2729.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">0.1%</text>
+<text x="540.0" y="2746.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Last record by another entrant: rukafe0x, 8 Dec, 15,136 gas (0.018%) more than this record</text>
+<text x="1180.0" y="2695.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 21 Dec</text>
+<text x="1370.0" y="2695.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2754.0" x2="1540.0" y2="2754.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2774.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">ML-DSA-44</text>
+<text x="340.0" y="2774.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">167.2 million gas</text>
+<text x="540.0" y="2774.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Over the limit as scored, 1.67 times it. The front page's older account figure (22 Oct, not</text>
+<text x="540.0" y="2791.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">updated since): 45.8 million per transaction for an account that did the key's work once at</text>
+<text x="540.0" y="2808.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">creation, inside the limit</text>
+<text x="540.0" y="2825.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Baseline: 618.1 million, 3.7× this record. Gas saved by nadai2010 76%, rukafe0x 22%, odinfree</text>
+<text x="540.0" y="2842.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">0.4%</text>
+<text x="540.0" y="2859.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Last record by another entrant: binharold, 14 Dec, 24,708 gas (0.015%) more than this record</text>
+<text x="1180.0" y="2774.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 21 Dec</text>
+<text x="1370.0" y="2774.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2867.0" x2="1540.0" y2="2867.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2887.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">SLH-DSA-128s</text>
+<text x="340.0" y="2887.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">396.3 million gas</text>
+<text x="540.0" y="2887.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">3.96 times the limit (the page says 4× over), per transaction the same figure</text>
+<text x="540.0" y="2904.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Baseline: 3,683.9 million, 9.3× this record. Gas saved by nadai2010 37%, odinfree 63%</text>
+<text x="540.0" y="2921.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Last record by another entrant: binharold, 6 Dec, 6,740 gas (0.002%) more than this record</text>
+<text x="1180.0" y="2887.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 20 Dec</text>
+<text x="1370.0" y="2887.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record</text>
+<line x1="60.0" y1="2929.0" x2="1540.0" y2="2929.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="2959.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="17" fill="#191919" text-anchor="start" font-weight="700">Proof systems: recursion.fast (Yukon, Eigen Labs), Stwo and starks (provably.fast, Starknet Foundation)</text>
+<text x="60.0" y="2981.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">recursion.fast: the smallest final proof for 16 recursive steps over 4 MiB each is 34.6 KiB, 323 bytes below the second entrant (carni-ships) and 789 bytes below the recmo entry it builds on (a smaller</text>
+<text x="60.0" y="3000.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">proof is cheaper to send and store). Stwo: the fastest measured build of StarkWare's prover runs at 2.81× the speed of unmodified Stwo (a faster prover cuts the time and cost of making proofs), but the</text>
+<text x="60.0" y="3019.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">board has promoted nothing since 1 Dec, when its frontier reached about 2.56×. starks: the goal, a proof that lets STARK verifiers run about 150 checks instead of 200 (which would make STARK proofs</text>
+<text x="60.0" y="3038.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" fill="#191919" text-anchor="start" font-weight="600">smaller), is still open.</text>
+<text x="60.0" y="3059.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">One row per board, each in its own unit. recursion.fast: size of the final proof, smaller is better, and accepted means the automatic Lean certificate check passed. Stwo: speed of the prover with the same proofs byte</text>
+<text x="60.0" y="3076.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">for byte, higher is better. A result is a measured improvement when at least 1% faster than the frontier in both sessions, and joins the frontier (is promoted) only when the slow end of its 95% interval is also 1%</text>
+<text x="60.0" y="3093.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">faster and its peak memory stays within 1% of the frontier's. starks: a proof in Lean of a tighter bound on how many random challenges can fool a STARK's proximity test, where a result (a lemma or a sub-case counts) is</text>
+<text x="60.0" y="3110.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">accepted after two outside reviews.</text>
+<text x="60.0" y="3133.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Board and task</text>
+<text x="340.0" y="3133.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Best result</text>
+<text x="540.0" y="3133.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Compared with</text>
+<text x="1180.0" y="3133.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">Holder, date</text>
+<text x="1370.0" y="3133.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#666666" text-anchor="start" font-weight="600">The board's status word</text>
+<line x1="60.0" y1="3140.0" x2="1540.0" y2="3140.0" stroke="#c2c2c2" stroke-width="1"/>
+<text x="60.0" y="3161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">recursion.fast, final proof size (16</text>
+<text x="60.0" y="3178.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">recursive steps, each over 4 MiB of</text>
+<text x="60.0" y="3195.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">data)</text>
+<text x="340.0" y="3161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">34.6 KiB (35,391 bytes)</text>
+<text x="540.0" y="3161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Declared base of this entry: recmo's 35.3 KiB (36,180 bytes) of 28 Dec, 789 bytes larger.</text>
+<text x="540.0" y="3178.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">recmo's own records that week: 47.6 KiB on 22 Dec, 39.4 KiB on 24 Dec. Second on the board at</text>
+<text x="540.0" y="3195.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">the snapshot: carni-ships, 35,714 bytes, 323 bytes above this entry</text>
+<text x="1180.0" y="3161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 28 Dec</text>
+<text x="1370.0" y="3161.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">accepted</text>
+<line x1="60.0" y1="3203.0" x2="1540.0" y2="3203.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="3223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Stwo mainnet, prover speed</text>
+<text x="340.0" y="3223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">2.81× the speed of</text>
+<text x="340.0" y="3240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">unmodified Stwo, measured</text>
+<text x="540.0" y="3223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Not promoted: the frontier the board has adopted is about 2.56× and last moved on 1 Dec, to</text>
+<text x="540.0" y="3240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">two non-record results of binharold. None of the 10 records since 20 Nov was promoted, and</text>
+<text x="540.0" y="3257.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">why is not public. Previous record: binharold, 23 Nov, 2.56×</text>
+<text x="1180.0" y="3223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">odinfree, 28 Dec</text>
+<text x="1370.0" y="3223.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">record (fastest measured</text>
+<text x="1370.0" y="3240.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">result), not promoted</text>
+<line x1="60.0" y1="3265.0" x2="1540.0" y2="3265.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="3285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">starks, the open goal: a Lean proof</text>
+<text x="60.0" y="3302.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="600">that STARK verifiers need fewer checks</text>
+<text x="340.0" y="3285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">Goal open: no target</text>
+<text x="340.0" y="3302.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">statement proved at every</text>
+<text x="340.0" y="3319.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start" font-weight="700">size</text>
+<text x="540.0" y="3285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">The headline target, a bound at the board's parameters, is unproved, as are its two other</text>
+<text x="540.0" y="3302.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">targets. 768 rows accepted, none since 3 Dec, and 36 claims wait for review. StarkWare's blog</text>
+<text x="540.0" y="3319.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">describes the aim as moving from 200 checks toward 150 without weakening security</text>
+<text x="1180.0" y="3285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">newest accepted result per</text>
+<text x="1180.0" y="3302.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">problem, seven problems:</text>
+<text x="1180.0" y="3319.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">binharold 2, odinfree 2,</text>
+<text x="1180.0" y="3336.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">gaijin-01, omarespejel,</text>
+<text x="1180.0" y="3353.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">py2755. Last acceptance 3</text>
+<text x="1180.0" y="3370.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Dec</text>
+<text x="1370.0" y="3285.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">goal open, partial</text>
+<text x="1370.0" y="3302.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">results accepted (two</text>
+<text x="1370.0" y="3319.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">outside reviews)</text>
+<line x1="60.0" y1="3378.0" x2="1540.0" y2="3378.0" stroke="#e7e7e7" stroke-width="1"/>
+<text x="60.0" y="3408.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start">Disclosure: odinfree works at StarkWare. The four provably.fast boards are run by the Starknet Foundation, the postquantum board jointly with StarkWare, the Stwo board measures StarkWare's prover, and the starks</text>
+<text x="60.0" y="3425.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#191919" text-anchor="start">board's aim is described on StarkWare's blog.</text>
+<text x="60.0" y="3448.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">Snapshot of 30 December 2026: all nine boards re-read 10:55 to 11:15 UTC. A date on a row is that result's own, in UTC. Values from the boards' public pages, exports and APIs. Entrants by public handle, outside authors</text>
+<text x="60.0" y="3465.0" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" fill="#666666" text-anchor="start">by surname.</text>
+</svg>
