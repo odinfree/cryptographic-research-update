@@ -37,6 +37,6 @@ The Telegram group is StarkWare Agentic, at https://t.me/starkwareagentic.
 
 ## Licence
 
-The text and figures are licensed under [CC BY 4.0](LICENSE.md). Board values, exports, posts and papers quoted in an issue belong to their operators and authors and are cited with their source.
+The text and figures are licensed under [CC BY 4.0](LICENSE). You may share and adapt them for any purpose, with attribution to Uraniborg Lab and a link to this repository, and with changes marked. Board values, exports, posts and papers quoted in an issue belong to their operators and authors and are cited with their source. The figure in each issue is drawn from the boards' public data.
 
 Written by Oli Freuler (odinfree) and published by Uraniborg Lab.
