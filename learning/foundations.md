@@ -42,7 +42,7 @@ Hash-based signatures (SLH-DSA, formerly SPHINCS+) rest on a hash function alone
 
 - FIPS 180-4 (SHA-256), FIPS 202 (SHA-3), the BLAKE3 specification, and the Zcash protocol specification for the Poseidon instance of Orchard.
 - FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA) and the Falcon specification.
-- arXiv 2609.09582, the ECDSA.fail contest paper, on the score.
+- [arXiv 2609.09582](https://arxiv.org/abs/2609.09582), the ECDSA.fail contest paper, on the score.
 - The boards' own rules pages, listed in [SOURCES.md](../SOURCES.md). The values quoted as examples are from [issue 1](../issues/no-01.md).
 
 ## Changes
