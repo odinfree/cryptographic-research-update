@@ -43,7 +43,7 @@ Changes that start a new series or change what a figure means. The dates are the
 
 - The status of the ECDSA.fail benchmark after 31 December 2026, to be read on 1 January.
 - A human decision on any BN254 entry, and the setter's answer to the objections.
-- ePrint 2026/3598 version 2, which the authors' note of 30 December announces at 81.0 bits.
+- [ePrint 2026/3598](https://eprint.iacr.org/2026/3598) version 2, which the authors' note of 30 December announces at 81.0 bits.
 - The Stwo frontier, which still names a 2.56× commit while the best measured result is 2.81×.
 - The next batch of accepted rows on starks.provably.fast, and the 36 waiting claims.
 - What is below 32 KiB on recursion.fast, where recmo writes that ideas run out.
